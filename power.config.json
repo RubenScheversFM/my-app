@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "appId": "d971104e-60cb-42b1-ae9c-259e3995a2fc",
+  "appDisplayName": "App From Scratch",
+  "region": "prod",
+  "environmentId": "d3d0ba3e-b2e1-e900-8ad7-ae31034a1c46",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "https://localhost:5173",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
